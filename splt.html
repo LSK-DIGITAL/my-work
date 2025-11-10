@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background:rgb(211, 202, 202);}
+        .cnt{display:flex;justify-content: center;align-items: center;height:100vh;}
+        .itm{width:50vh;height:60vh;background:linear-gradient(130deg,rgb(139,0,0)
+             50%,white 50%);border-radius: 10px; }
+        h4{margin-left:30%;color:white;}
+        input{outline:none;border-radius:5px;border:none;width:80%;margin-left:10%;padding:10px;
+        box-sizing: border-box;height: 10px;}
+        input::placeholder{font-size: 9px;}
+        input:focus{background-color:rgb(215, 196, 196);}
+        #pword{margin-top:10%;}
+        button{margin-left: 30%;margin-top:8%;background-color:rgb(139,0, 0) ;border:none;
+        color:white;border-radius:10px;box-sizing: border-box;width:45%;height:12%;}
+    </style>
+</head>
+<body>
+    <div class="cnt">
+        <div class="itm">
+          <h4>LOGIN</h4>  
+          <input type="text" placeholder="USERNAME" name="username">
+          <input type="password" placeholder="PASSWORD" name="password" required id="pword">
+          <button>LOGIN</button>
+        </div>
+    </div>
+</body>
+</html>
